@@ -1,4 +1,4 @@
-git checkout origin master
+git checkout origin master\n
 git pull upstream master
 git checkout -b feature-name
 work on a feature
