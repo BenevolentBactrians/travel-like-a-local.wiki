@@ -1,3 +1,5 @@
+
+***
 * git checkout origin master
 * git pull upstream master
 * git checkout -b feature-name
