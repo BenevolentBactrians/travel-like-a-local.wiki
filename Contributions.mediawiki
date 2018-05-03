@@ -1,4 +1,6 @@
-git checkout origin master\n
+git checkout origin master
+***
+
 git pull upstream master
 git checkout -b feature-name
 work on a feature
@@ -20,3 +22,10 @@ squash and merge
 
 git checkout origin master
 git pull upstream master
+***
+
+***
+
+***
+
+***
