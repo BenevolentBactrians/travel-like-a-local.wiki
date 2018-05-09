@@ -1,1 +1,1 @@
-image
+![](https://github.com/BenevolentBactrians/travel-like-a-local/blob/master/documents/application%20architecture.png)
