@@ -1,5 +1,5 @@
 
-[search page](https://xd.adobe.com/view/08d942b6-9cc1-4e58-6678-19d541abacf4-7ee8/)
+![search page](https://xd.adobe.com/view/08d942b6-9cc1-4e58-6678-19d541abacf4-7ee8/)
 
 [explore page](https://xd.adobe.com/view/08d942b6-9cc1-4e58-6678-19d541abacf4-7ee8/screen/866f9195-605f-4c6e-a9fa-e6753ecb4746/Suggestions)
 
