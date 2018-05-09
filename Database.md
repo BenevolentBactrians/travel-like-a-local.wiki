@@ -1,0 +1,1 @@
+![](https://github.com/BenevolentBactrians/travel-like-a-local/blob/master/documents/Database%20Relationship%20Diagram.png)
